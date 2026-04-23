@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+</head>
+<body>
+    <nav>
+        <button id="homeBtn">Home</button>
+        <button id="contactBtn">Contato</button>
+    </nav>
+    <div id="app"></div>
+    <script type="module">
+        import { body, renderContactPage } from './pages/body.js';
+        
+        function renderHome() {
+            const homePage = body();
+            document.title = homePage.title;
+            document.getElementById('app').innerHTML = homePage.content;
+        }
+        
+        function renderContact() {
+            const contactPage = renderContactPage();
+            document.title = contactPage.title;
+            document.getElementById('app').innerHTML = contactPage.content;
+        }
+        
+        // Event listeners dos botões
+        document.getElementById('homeBtn').addEventListener('click', renderHome);
+        document.getElementById('contactBtn').addEventListener('click', renderContact);
+        
+        // Carregar a home page ao iniciar
+        renderHome();
+    </script>
+</body>
+</html>

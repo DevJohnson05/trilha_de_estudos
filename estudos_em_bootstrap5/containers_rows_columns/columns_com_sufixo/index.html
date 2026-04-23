@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" 
+    rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" 
+    crossorigin="anonymous"
+    >
+    <style>
+        .container {
+            background-color: lightblue;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Colunas autoajustavéis 
+        Essas colunas se ajustam automaticamente para ocupar o espaço disponível igualmente.  -->
+
+        <div class="row">
+            <div class="col">A</div>
+            <div class="col">A</div>
+            <div class="col">A</div>
+        </div>
+    </div>
+
+    <!--
+        Essas colunas se ajustam automaticamente para ocupar o espaço disponível igualmente.
+        Como há três colunas, cada uma ocupará um terço do espaço disponível (33,33%).
+    -->
+
+    <!--Colunas com sufixos númericos -->
+
+    <div class="container">
+        <div class="row">
+            <div class="col-4">A</div>
+            <div class="col-4">A</div>
+            <div class="col-4">A</div>
+        </div>
+    </div>
+
+   <!--
+        Essas colunas ocupam uma largura fixa de 4 unidades cada.
+        Como o sistema de grid do Bootstrap é baseado em 12 unidades, 
+        cada coluna ocupará um terço do espaço disponível (33,33%).
+    -->
+
+
+</body>
+</html>

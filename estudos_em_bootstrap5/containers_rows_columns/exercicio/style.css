@@ -1,0 +1,19 @@
+.container {
+    background-color: aquamarine;
+    border: 1px solid black;
+}
+.col {
+    border: 1px solid red;
+}
+.row {
+    border: 1px solid red;
+}
+#verde{
+    background-color: green;
+}
+#azul{
+    background-color: blue;
+}
+#amarelo{
+    background-color: yellow;
+}
